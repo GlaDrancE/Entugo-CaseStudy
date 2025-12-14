@@ -1,4 +1,4 @@
-# Entugo — QR-Based Customer Engagement & Loyalty Platform for Restaurants
+# Entugo — QR-Based Customer Engagement & Loyalty Platform for Restaurants (https://entugo.com)
 
 **Entugo** is a production-grade SaaS platform that helps restaurants **capture verified customer reviews, run loyalty programs, and automate customer engagement** using QR codes — without relying on expensive POS integrations or fragmented tools.
 
